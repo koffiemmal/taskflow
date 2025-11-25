@@ -64,3 +64,4 @@ const getInitials = (name) => {
   return name.substring(0, 2).toUpperCase();
 };
 </script>
+

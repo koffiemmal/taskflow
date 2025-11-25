@@ -77,3 +77,4 @@ const getCategoryClass = (category) => {
   return classes[category] || "bg-gray-100 text-gray-600";
 };
 </script>
+
